@@ -22,11 +22,11 @@ I enjoy working across the frontend and backend, understanding system architectu
 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,html,css" />
-</p>⚛️ Frontend Development
+  <img src="https://skillicons.dev/icons?i=js,ts,python,cpp,html,css" />
+</p>🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,reactrouter" />
+  <img src="https://skillicons.dev/icons?i=react,reactrouter,tailwind" />
 </p>⚙️ Backend Development
 
 <p>
@@ -40,12 +40,19 @@ I enjoy working across the frontend and backend, understanding system architectu
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode" />
-</p>📡 Other Technologies
+</p>📡 Hardware & IoT
 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino" />
-  <img src="https://img.shields.io/badge/EJS-B4CA65?style=flat&logo=ejs&logoColor=black" />
-</p>Additional Concepts: REST APIs, MVC Architecture, Authentication & Authorization, Responsive Web Design, SQL and Database Management.
+</p>🧩 Additional Technical Concepts
+
+- RESTful API Development
+- MVC Architecture
+- Responsive Web Design
+- Authentication & Authorization
+- Database Design and Management
+- CRUD Operations
+- API Integration
 
 ---
 
