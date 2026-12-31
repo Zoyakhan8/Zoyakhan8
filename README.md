@@ -1,6 +1,6 @@
 👋 Hey, I'm Zoya Khan!
 
-💻 Computer Science Student | Aspiring Full-Stack Developer
+💻 Computer Science Student |  Full-Stack Developer
 
 I'm a Computer Science undergraduate passionate about building practical applications, exploring new technologies, and solving real-world problems through code.
 
